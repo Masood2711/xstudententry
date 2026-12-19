@@ -63,30 +63,31 @@ function App() {
           <div className="form-group">
             <label htmlFor="age">Age</label>
             <input
-              type="number"
-              id="age"
-              name="age"
-              placeholder="e.g. 16"
-              value={age}
-              onChange={(event) => setAge(event.target.value)}
-              min="1"
-              required
+                type="number"
+                id="age"
+                name="age"
+                placeholder="e.g. 16"
+                value={age}
+                onChange={(event) => setAge(event.target.value)}
+                min="1"
+                required
             />
           </div>
 
           <div className="form-group">
             <label htmlFor="grade">Grade</label>
             <select
-                id="grade"
-                name="grade"
-                value={grade}
-                onChange={(event) => setGrade(event.target.value)}
-                required
+            id="grade"
+            name="grade"
+            value={grade}
+            onChange={(event) => setGrade(event.target.value)}
+            required
             >
             <option value="">Select grade</option>
+
             {[5, 6, 7, 8, 9, 10, 11, 12].map((item) => (
                 <option key={item} value={item}>
-                {item}
+                 Class {item}
                 </option>
             ))}
             </select>
