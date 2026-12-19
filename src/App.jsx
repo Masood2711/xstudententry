@@ -53,7 +53,7 @@ function App() {
               type="text"
               id="name"
               name="name"
-              placeholder="Enter student name"
+              placeholder="e.g. MS Dhoni"
               value={name}
               onChange={(event) => setName(event.target.value)}
               required
@@ -66,7 +66,7 @@ function App() {
               type="number"
               id="age"
               name="age"
-              placeholder="Enter student age"
+              placeholder="e.g. 16"
               value={age}
               onChange={(event) => setAge(event.target.value)}
               min="1"
@@ -77,18 +77,18 @@ function App() {
           <div className="form-group">
             <label htmlFor="grade">Grade</label>
             <select
-              id="grade"
-              name="grade"
-              value={grade}
-              onChange={(event) => setGrade(event.target.value)}
-              required
+                id="grade"
+                name="grade"
+                value={grade}
+                onChange={(event) => setGrade(event.target.value)}
+                required
             >
-              <option value="">Select grade</option>
-              {Array.from({ length: 12 }, (_, index) => (
-                <option key={index + 1} value={`Class ${index + 1}`}>
-                  Class {index + 1}
+            <option value="">Select grade</option>
+            {[5, 6, 7, 8, 9, 10, 11, 12].map((item) => (
+                <option key={item} value={item}>
+                {item}
                 </option>
-              ))}
+            ))}
             </select>
           </div>
 
