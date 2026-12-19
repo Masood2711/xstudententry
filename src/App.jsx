@@ -66,7 +66,7 @@ function App() {
                 type="number"
                 id="age"
                 name="age"
-                placeholder="e.g. 16"
+                placeholder="e.g. 14"
                 value={age}
                 onChange={(event) => setAge(event.target.value)}
                 min="1"
